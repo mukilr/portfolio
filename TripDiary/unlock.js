@@ -10,7 +10,7 @@ async function unlock(raw){
  try{
   const bytes=decodeKey(raw);
   const secret=await crypto.subtle.importKey('raw',bytes,{name:'AES-GCM'},false,['decrypt']);
-  const response=await fetch('trip.enc',{credentials:'omit',referrerPolicy:'no-referrer'});
+  const response=await fetch('trip.enc',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
   if(!response.ok)throw new Error('payload unavailable');
   const payload=new Uint8Array(await response.arrayBuffer());
   if(payload.length<30)throw new Error('payload invalid');
