@@ -24,12 +24,8 @@ button:disabled{opacity:.65;cursor:wait}
 </style>
 </head>
 <body>
-<main id="lock">
-<section><h1>Private trip animation</h1><p>Open your original invitation link, or enter its access key to unlock the trip.</p>
-<form id="unlock-form"><label for="key">Access key</label><input type="password" id="key" autocomplete="off" spellcheck="false" required placeholder="Paste access key"><button id="unlock" type="submit">Unlock trip</button><p id="status" role="status" aria-live="polite"></p></form>
-</section>
-</main>
+<p id="status" role="status" aria-live="polite">Loading trip…</p>
 <iframe id="animation" title="Animated trip map" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" allow="fullscreen" allowfullscreen hidden></iframe>
-<script src="unlock.js?v=portrait2" defer></script>
+<script src="unlock.js?v=direct1" defer></script>
 </body>
 </html>
