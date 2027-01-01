@@ -155,6 +155,9 @@ Resources:
               }
             };
           }
+          if (request.uri === '/TripDiary/') {
+            request.uri = '/TripDiary/index.html';
+          }
           return request;
         }
 

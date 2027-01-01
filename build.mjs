@@ -10,3 +10,4 @@ for (const file of ["index.html", "2026-Dev-Trip.html", "resume.html", "styles.c
 
 await cp("assets/Mukil_Rajeev_Resume.pdf", "dist/assets/Mukil_Rajeev_Resume.pdf");
 await cp("server/index.js", "dist/server/index.js");
+await cp("TripDiary", "dist/TripDiary", { recursive: true });
